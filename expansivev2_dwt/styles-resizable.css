@@ -1,0 +1,384 @@
+html { margin: 0px; padding: 0px; }
+
+body {
+	margin: 0px;
+	padding: 0px 20px 0px 20px;
+	background: #eee url('images/bg.gif');
+	color: #000;
+	font: .8em Verdana, Arial, Helvetica, sans-serif;
+}
+
+a:link { color: #369; }
+a:visited { color: #7691b7; }
+a:active, a:hover { color: #eead10; }
+
+img { border: 0px; }
+.clear { clear: both; }
+.content { padding: 5px; }
+.catalog {
+	width: 170px;
+	height: 150px;
+	float: left;
+	text-align: center;
+}
+
+h1 {
+	color: #999;
+	font: bold 140% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h2 {
+	color: #999;
+	font: bold italic 140% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h3 {
+	color: #999;
+	font: bold 125% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h4 {
+	color: #999;
+	font: bold italic 125% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h5 {
+	color: #999;
+	font: bold 100% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h6 {
+	color: #999;
+	font: bold italic 100% Verdana, Arial, Helvetica, sans-serif;
+}
+
+#profile {
+	background: #fff;
+	margin: 10px;
+	padding: 10px;
+	border: solid 1px #999;
+}
+
+#container {
+	background: #fff;
+	border-right: solid 1px #999;
+	border-bottom: solid 1px #999;
+	border-left: solid 1px #999;
+}
+
+/* provenance strip: this is a reconstruction, not the live company site */
+#archivenote {
+	background: #f3f2ee;
+	border-bottom: solid 1px #ccc;
+	color: #666;
+	font-size: 75%;
+	padding: 3px 8px;
+	text-align: center;
+}
+
+#se {
+	color: #999;
+	font-size: 80%;
+	padding: 2px;
+}
+
+#logo {
+	float: left;
+}
+
+#toplinks {
+	float: right;
+}
+
+#top {
+	height: 50px;
+}
+
+#hmenu {
+	background: url('images/horizontalbg.gif') repeat-x;
+	height: 33px;
+	text-align: center;
+}
+
+	#hmenu ul {
+		margin: 0px;
+		padding: 6px 0px 0px 0px;
+		list-style: none;
+	}
+	
+	#hmenu li {
+		display: inline;
+		font: bold 85% Arial, Helvetica, sans-serif;
+	}
+	
+	#hmenu li a:link, #hmenu li a:visited {
+		text-decoration: none;
+		color: #000;
+		padding: 0px 5px 0px 5px;
+	}
+	
+	#hmenu li a:active, #hmenu li a:hover {
+		text-decoration: underline;
+	}
+	
+#body2col {
+	border-top: solid 1px #999;
+	background: url('images/columns.gif') repeat-y;
+}
+
+/* Hides from IE5-mac \*/
+* html #body2col {height: 1%;}
+/* End hide from IE5-mac */ 
+
+#outerbody {
+	border-left: solid 206px #fff; 
+/*	width: auto; */
+}
+
+#innerbody {
+/*	margin: 0px;  */
+	width: 100%;
+}
+
+#body2 {
+	width: 206px;
+	float: left;
+	margin-left: -206px;
+	position: relative;
+	/* z-index: 10; */
+}
+
+	#leftflash {
+		background: url('images/smallclouds.jpg') no-repeat;
+		border-bottom: solid 1px #999;
+		width: 206px;
+		height: 46px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 45px;
+	}
+		html>body #leftflash { height: 45px; }
+
+	#leftflash a {
+		display: block;
+		height: 100%;
+		text-decoration: none;
+	}
+	
+	#leftmenu ul {
+		margin: 0px;
+		padding: 0px;
+		list-style: none;
+		font: bold 85% Arial, Helvetica, sans-serif;
+	}
+	
+	#leftmenu ul a:link, #leftmenu ul a:visited {
+		display: block;
+		width: auto;
+		height: 23px;
+		border-top: solid 1px #fff;
+		border-bottom: solid 1px #999;
+		background: #eee;
+		color: #000;
+		text-decoration: none;
+		text-align: left;
+		padding-top: 5px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 18px;
+	}
+		html>body #leftmenu ul a:link, html>body #leftmenu ul a:visited { height: 18px; }
+	
+	#leftmenu ul a:active, #leftmenu ul a:hover {
+		background: #ddd;
+	}
+
+#body1 {
+	float: left;
+	width: 100%;
+	/* z-index: 12; */
+}
+
+	#mainmovie {
+		border-bottom: solid 1px #999;
+		background: #91a5c1;
+	}
+	
+	#specialtext {
+		margin-left: 1px;
+		border-bottom: solid 1px #999;
+		background: #91a5c1;
+		height: 46px;
+		padding: 4px 10px 4px 10px;
+		text-align: center;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 37px;
+	}
+		html>body #specialtext { height: 37px; }
+
+		#specialtext h1 {
+			color: #fff;
+			font: bold 150% Arial, Helvetica, sans-serif;
+			margin: 0px;
+		}
+
+		#specialtext p {
+			margin: 2px 0px 0px 0px;
+		}
+
+
+	#outerbody2 {
+		border-right: solid 242px #fff; 
+		width: auto;
+	}
+	
+	#innerbody2 {
+		margin: 0px;
+		width: 100%;
+	}
+	
+	#body1a {
+		float: left;
+		position: relative;
+		width: 100%;
+		z-index: 14;
+	}
+	
+	#body1b {
+		width: 242px;
+		float: left;
+		margin-right: -242px;
+		position: relative;
+		z-index: 15;
+		padding: 5px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		width: 232px;
+	}
+		html>body #body1b { width: 232px; }
+
+
+
+/* fixes for mozilla 
+#outerbody > #innerbody, #outerbody2 > #innerbody2 { border-bottom: 1px solid transparent; }
+#body2, #body1b { margin-right: 1px; }
+
+*/
+
+/* product pages: one page per category, each former sub-category a text block.
+   The column is fluid -- it fills a wide window and reflows down to a narrow
+   one, rather than sitting at a fixed width. */
+.prodbody {
+	width: auto;
+}
+
+	.prodbody p {
+		margin: 0px 0px 7px 0px;
+	}
+
+	.prodbody img {
+		margin-bottom: 6px;
+	}
+
+.subsec {
+	border-top: solid 1px #b0b8c4;
+	margin: 14px 0px 0px 0px;
+	padding-top: 8px;
+}
+
+	/* first block sits under the category's own text -- no rule, or it reads
+	   as an underline on that text */
+	.subsec.nohr {
+		border-top: none;
+		padding-top: 0px;
+	}
+
+	.subsec h3 {
+		color: #369;
+		font: bold 100% Verdana, Arial, Helvetica, sans-serif;
+		margin: 0px 0px 4px 0px;
+	}
+
+.infobox {
+	font-size: 85%;
+}
+
+.infobox h2 {
+	background: url('images/infobox.gif') no-repeat;
+	font-size: 100%;
+	color: #000;
+	font-style: normal;
+	padding: 3px 3px 4px 3px;
+	margin: 0px;
+	text-align: center;
+}
+
+.infobox p { margin: 0px 0px 8px 0px; }
+
+/* Hides from IE5-mac \*/
+* html .infobox {height: 1%;}
+/* End hide from IE5-mac */ 
+
+
+#footer {
+	clear: both;
+	border-top: solid 1px #999;
+	font-size: 80%;
+	padding: 4px;
+}
+
+/* nothing may push the page wider than the window */
+.content img, .content table {
+	max-width: 100%;
+}
+
+.content img {
+	height: auto;
+}
+
+/* narrow windows and phones: the menu column stops floating and stacks above
+   the text, so the page reflows instead of scrolling sideways */
+@media screen and (max-width: 720px) {
+	body { padding: 0px; }
+
+	#outerbody { border-left: 0px; }
+	#outerbody2 { border-right: 0px; }
+
+	#body2 {
+		width: auto;
+		float: none;
+		margin-left: 0px;
+	}
+
+	#body1 {
+		float: none;
+		width: auto;
+	}
+
+	#body1b {
+		width: auto;
+		float: none;
+		margin-right: 0px;
+	}
+
+	#body2col { background: none; }
+
+	#leftflash {
+		width: auto;
+		background-color: #fff;
+	}
+
+	#specialtext {
+		height: auto;
+		padding: 6px 10px;
+	}
+
+	#leftmenu ul {
+		font-size: 90%;
+	}
+}

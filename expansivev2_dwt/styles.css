@@ -1,0 +1,236 @@
+html { margin: 0px; padding: 0px; }
+
+body {
+	margin: 0px;
+	padding: 0px;
+	background: #eee url('images/bg.gif');
+	color: #000;
+	font: .8em Verdana, Arial, Helvetica, sans-serif;
+}
+
+a:link { color: #369; }
+a:visited { color: #7691b7; }
+a:active, a:hover { color: #eead10; }
+
+img { border: 0px; }
+.clear { clear: both; }
+.content { padding: 5px; }
+.catalog {
+	width: 170px;
+	height: 150px;
+	float: left;
+	text-align: center;
+}
+
+h1 {
+	color: #999;
+	font: bold 140% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h2 {
+	color: #999;
+	font: bold italic 140% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h3 {
+	color: #999;
+	font: bold 125% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h4 {
+	color: #999;
+	font: bold italic 125% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h5 {
+	color: #999;
+	font: bold 100% Verdana, Arial, Helvetica, sans-serif;
+}
+
+h6 {
+	color: #999;
+	font: bold italic 100% Verdana, Arial, Helvetica, sans-serif;
+}
+
+#profile {
+	background: #fff;
+	margin: 10px;
+	padding: 10px;
+	border: solid 1px #999;
+}
+
+#container {
+	background: #fff;
+	width: 750px;
+	border-right: solid 1px #999;
+	border-bottom: solid 1px #999;
+	/* box model hack */
+	voice-family: "\"}\"";
+	voice-family:inherit;
+	width: 749px;
+}
+	html>body #container { width: 749px; }
+
+#se {
+	color: #999;
+	font-size: 80%;
+	padding: 2px;
+}
+
+#toplinks {
+	position: relative;
+	width: 225px;
+	left: 520px;
+	top: -35px;
+}
+
+#hmenu {
+	background: url('images/horizontalbg.gif') repeat-x;
+	height: 33px;
+	position: relative;
+	top: -35px;
+	text-align: center;
+}
+
+	#hmenu ul {
+		margin: 0px;
+		padding: 6px 0px 0px 0px;
+		list-style: none;
+	}
+	
+	#hmenu li {
+		display: inline;
+		font: bold 85% Arial, Helvetica, sans-serif;
+	}
+	
+	#hmenu li a:link, #hmenu li a:visited {
+		text-decoration: none;
+		color: #000;
+		padding: 0px 5px 0px 5px;
+	}
+	
+	#hmenu li a:active, #hmenu li a:hover {
+		text-decoration: underline;
+	}
+
+#body2col {
+	margin-top: -25px;
+	background: url('images/columns.gif') repeat-y;
+	border-top: solid 1px #999;
+	width: 749px;
+}
+
+#body2 {
+	width: 206px;
+	float: left;
+}
+
+	#leftflash { 
+		background: url('images/smallclouds.jpg') no-repeat;
+		border-bottom: solid 1px #999;
+		width: 206px;
+		height: 118px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 117px;
+	}
+		html>body #leftflash { height: 117px; }
+	
+	#leftmenu ul {
+		margin: 0px;
+		padding: 0px;
+		list-style: none;
+		font: bold 85% Arial, Helvetica, sans-serif;
+	}
+	
+	#leftmenu ul a:link, #leftmenu ul a:visited {
+		display: block;
+		width: 206px;
+		height: 30px;
+		border-top: solid 1px #fff;
+		border-bottom: solid 1px #999;
+		background: #eee;
+		color: #000;
+		text-decoration: none;
+		text-align: left;
+		padding-top: 7px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 23px;
+	}
+		html>body #leftmenu ul a:link, html>body #leftmenu ul a:visited { height: 23px; }
+	
+	#leftmenu ul a:active, #leftmenu ul a:hover {
+		background: #ddd;
+	}
+
+#body1 {
+	width: 542px;
+	float: left;
+	margin-left: 1px;
+}
+
+	#mainmovie {
+		border-bottom: solid 1px #999;
+		background: #91a5c1;
+	}
+	
+	#specialtext {
+		border-bottom: solid 1px #999;
+		background: #91a5c1;
+		height: 100px;
+		padding: 10px;
+		text-align: center;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		height: 80px;
+	}
+		html>body #specialtext { height: 80px; }
+		
+		#specialtext h1 {
+			color: #fff;
+			font: bold 150% Arial, Helvetica, sans-serif;
+			margin-bottom: -10px;
+		}
+	
+	#body1a {
+		width: 300px;
+		float: left;
+	}
+	
+	#body1b {
+		width: 242px;
+		float: left;
+		padding: 5px;
+		/* box model hack */
+		voice-family: "\"}\"";
+		voice-family:inherit;
+		width: 232px;
+	}
+		html>body #body1b { width: 232px; }
+		
+.infobox {
+	font-size: 85%;
+}
+
+.infobox h2 {
+	background: url('images/infobox.gif') no-repeat;
+	font-size: 100%;
+	color: #000;
+	font-style: normal;
+	padding: 3px 3px 4px 3px;
+	margin: 0px;
+	text-align: center;
+}
+
+.infobox p { margin-top: 0px; }
+
+#footer {
+	clear: both;
+	border-top: solid 1px #999;
+	font-size: 80%;
+	padding: 4px;
+}
